@@ -1,10 +1,8 @@
 <div align="center">
 
-<sub> " we call them.. " </sub>
+<sub> sign my atabook! </sub>
 
-<img src="https://file.garden/aw08Xdm52apO31hN/1000449357_pixian_ai.png" width="200">
+<img src="https://file.garden/aw08Xdm52apO31hN/1000449791_pixian_ai.png" width="200">
 <br>
 
-<sub> " █████████ " </sub>
-
-<img src="https://file.garden/aw08Xdm52apO31hN/1000449358_pixian_ai.png" width="100">
+<sub> [atabook](https://chiikawaop.atabook.org) </sub>
